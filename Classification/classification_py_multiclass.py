@@ -52,7 +52,7 @@ qwk_scorer = make_scorer(
 # ==========================
 # Load Dataset
 # ==========================
-df = pd.read_csv("/Users/jeromekeyaniyan/Documents/UAB/DA_O/Data Analysis/Practicum/Dataset/merged_features_clean (1).csv")
+df = pd.read_csv("r'path/to/features/csv/file")
 X = df.drop(columns=["FILE_NAME", "Malignancy_value"])
 y = df["Malignancy_value"]
 

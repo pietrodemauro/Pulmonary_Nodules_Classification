@@ -14,9 +14,9 @@ from NiftyIO import readNifty, saveNifty
 # ==============================================================================
 
 # Base path
-BaseDataFolder = r'C://Users//pietr//Desktop//Data_Analysis_Data' 
+BaseDataFolder = r'path/to/dataset/folder' 
 InputFolder = os.path.join(BaseDataFolder, 'VOIs', 'image')
-OutputFolder = BaseDataFolder 
+OutputFolder = 'path/to/desired/output/folder'
 
 # Directories and files
 TSV_FILE = os.path.join(BaseDataFolder, 'MetadatabyNoduleMaxVoting.txt')

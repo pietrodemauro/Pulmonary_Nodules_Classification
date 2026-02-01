@@ -425,7 +425,7 @@ def estrai_feature_da_cartella(roi_folder, mask_folder, meta_tsv_path):
 
 if __name__ == '__main__':
     # Base folder of your project
-    BASE = r'C://Users//pietr//Desktop//Data_Analysis_Data'
+    BASE = r'path/to/dataset/folder'
     
     # Folder containing intensity volumes (.nii.gz)
     ROI_FOLDER  = os.path.join(BASE, "VOIs", "image")

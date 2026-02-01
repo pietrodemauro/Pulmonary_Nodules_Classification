@@ -6,7 +6,7 @@ import numpy as np
 # Configuration
 # ==============================================================================
 
-BASE = r"C://Users//pietr//Desktop//Data_Analysis_Data"
+BASE = r'path/to/dataset/folder'
 FEATURE_DIR = os.path.join(BASE, "Features")
 
 MASK_FILE = os.path.join(FEATURE_DIR, "nodule_features_mask.csv")

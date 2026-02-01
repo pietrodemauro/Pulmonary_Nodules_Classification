@@ -70,7 +70,7 @@ def calculate_accuracy_ci(y_true, y_pred, confidence=0.95):
 # Load Dataset
 # ==========================
 print("Loading dataset...")
-df = pd.read_csv(r'C:\Users\pietr\Desktop\Data_Analysis_Data\Features\merged_features_clean.csv')
+df = pd.read_csv(r'path/to/features/csv/file')
 X = df.drop(columns=["FILE_NAME", "Diagnosis_value"])
 y = df["Diagnosis_value"]
 
