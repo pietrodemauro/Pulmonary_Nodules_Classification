@@ -13,5 +13,5 @@ Codes must be executed in the following order:
 3. merge_clean_features.py (for multi-class classification) or merge_clean_features_binary.py (for binary classification)
 4. classification_py_multiclass.py or classification_py_binary.py
 
-## Dependencies
-The code mus be modified adding the correct local path for the dataset and using the desired output files path
+## Must
+The codes must be modified adding the correct local path for the dataset and using the desired output files path
