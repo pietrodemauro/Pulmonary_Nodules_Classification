@@ -14,4 +14,4 @@ Codes must be executed in the following order:
 4. classification_py_multiclass.py or classification_py_binary.py
 
 ## Must
-The codes must be modified adding the correct local path for the dataset and using the desired output files path
+The codes must be modified adding the correct local path for the dataset and the desired path for the output files
