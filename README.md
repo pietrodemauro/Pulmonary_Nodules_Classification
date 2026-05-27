@@ -4,7 +4,7 @@ The dataset is the LUNA 16, sub-dataset of the LIDC-IDRI dataset.
 In this project we segment the nodules, we extract relevant features and we classify them. We perform two kinds of classifications: a binary classification (malign/benign) and a multiclass classification (5levels of malignancy from 1 to 5).
 
 ## DISCLAIMER
-This project has a didactic purpose only. It is far from being a relaiable instrument for pulmonary noduls classification. Additionally, there can be errors in the code, so beware of using them.
+This project has a didactic purpose only. It is far from being a relaiable instrument for pulmonary noduls classification. Additionally, there can be errors in the scripts, so beware of using them.
 
 ## Execution order
 Codes must be executed in the following order:
