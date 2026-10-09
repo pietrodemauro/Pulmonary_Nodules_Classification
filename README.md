@@ -1,4 +1,4 @@
-# Pulmonary Nodule Classification
+# Pulmonary Nodule Classification 
 This works is a university project for the curse of "Data Analysis, Optimization and Decision Making" of the Universitat Autonoma de Barcelona (UAB). The aim is to segment and classify nodules starting from their CT images.
 The dataset is the LUNA 16, sub-dataset of the LIDC-IDRI dataset.
 In this project we segment the nodules, we extract relevant features and we classify them. We perform two kinds of classifications: a binary classification (malign/benign) and a multiclass classification (5levels of malignancy from 1 to 5).
